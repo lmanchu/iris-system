@@ -1,7 +1,7 @@
 # MAGI System Snapshot
 
-**版本**: v2026-11-15
-**生成時間**: 2026-11-14T16:30:05.949Z
+**版本**: v2026-11-22
+**生成時間**: 2026-11-21T16:30:08.931Z
 **記憶檔案版本**: 2026-02-18 (v4.0 - 精簡版，三層記憶時代)
 
 ---
@@ -57,7 +57,7 @@ Model Name: Mac Studio
 
 ## 🤖 LaunchAgents 清單
 
-共 116 個定時任務：
+共 117 個定時任務：
 
 ### 1. com.lman.abuse-watch
 
@@ -539,217 +539,223 @@ Model Name: Mac Studio
 **排程**: Unknown
 
 
-### 81. com.lman.partnerships-sync
+### 81. com.lman.ow-tunnel-swift-acer-wsl
+
+**檔案**: `com.lman.ow-tunnel-swift-acer-wsl.plist`
+**排程**: Unknown
+
+
+### 82. com.lman.partnerships-sync
 
 **檔案**: `com.lman.partnerships-sync.plist`
 **排程**: 每日 9:00
 
 
-### 82. com.lman.persona-updater
+### 83. com.lman.persona-updater
 
 **檔案**: `com.lman.persona-updater.plist`
 **排程**: 每日 1:30
 
 
-### 83. com.lman.polyclaw-cfo
+### 84. com.lman.polyclaw-cfo
 
 **檔案**: `com.lman.polyclaw-cfo.plist`
 **排程**: 每日 9:00
 
 
-### 84. com.lman.qmd-update
+### 85. com.lman.qmd-update
 
 **檔案**: `com.lman.qmd-update.plist`
 **排程**: 每 72 小時
 
 
-### 85. com.lman.reddit-reply
+### 86. com.lman.reddit-reply
 
 **檔案**: `com.lman.reddit-reply.plist`
 **排程**: 每日 10:00
 
 
-### 86. com.lman.register-judge
+### 87. com.lman.register-judge
 
 **檔案**: `com.lman.register-judge.plist`
 **排程**: 每 0 小時
 
 
-### 87. com.lman.register-sweep
+### 88. com.lman.register-sweep
 
 **檔案**: `com.lman.register-sweep.plist`
 **排程**: 每日 7:40
 
 
-### 88. com.lman.scheduled-tasks-updater
+### 89. com.lman.scheduled-tasks-updater
 
 **檔案**: `com.lman.scheduled-tasks-updater.plist`
 **排程**: 每日 3:30
 
 
-### 89. com.lman.screenshot-watcher
+### 90. com.lman.screenshot-watcher
 
 **檔案**: `com.lman.screenshot-watcher.plist`
 **排程**: Unknown
 
 
-### 90. com.lman.slack-summary
+### 91. com.lman.slack-summary
 
 **檔案**: `com.lman.slack-summary.plist`
 **排程**: 每日 8:00
 
 
-### 91. com.lman.stablecoin-arbitrage
+### 92. com.lman.stablecoin-arbitrage
 
 **檔案**: `com.lman.stablecoin-arbitrage.plist`
 **排程**: 每 0 小時
 
 
-### 92. com.lman.startup-health-check
+### 93. com.lman.startup-health-check
 
 **檔案**: `com.lman.startup-health-check.plist`
 **排程**: 每日 9:00
 
 
-### 93. com.lman.sync-irisgoop
+### 94. com.lman.sync-irisgoop
 
 **檔案**: `com.lman.sync-irisgoop.plist`
 **排程**: 每日 2:00
 
 
-### 94. com.lman.tachikoma-april
+### 95. com.lman.tachikoma-april
 
 **檔案**: `com.lman.tachikoma-april.plist`
 **排程**: Unknown
 
 
-### 95. com.lman.tachikoma-askpg-irixion
+### 96. com.lman.tachikoma-askpg-irixion
 
 **檔案**: `com.lman.tachikoma-askpg-irixion.plist`
 **排程**: Unknown
 
 
-### 96. com.lman.tachikoma-daily-brief
+### 97. com.lman.tachikoma-daily-brief
 
 **檔案**: `com.lman.tachikoma-daily-brief.plist`
 **排程**: 每日 8:30
 
 
-### 97. com.lman.tachikoma-elena
+### 98. com.lman.tachikoma-elena
 
 **檔案**: `com.lman.tachikoma-elena.plist`
 **排程**: Unknown
 
 
-### 98. com.lman.tachikoma-kitt-irixion
+### 99. com.lman.tachikoma-kitt-irixion
 
 **檔案**: `com.lman.tachikoma-kitt-irixion.plist`
 **排程**: Unknown
 
 
-### 99. com.lman.tachikoma-qmd-server
+### 100. com.lman.tachikoma-qmd-server
 
 **檔案**: `com.lman.tachikoma-qmd-server.plist`
 **排程**: Unknown
 
 
-### 100. com.lman.tachikoma-weekly-summary
+### 101. com.lman.tachikoma-weekly-summary
 
 **檔案**: `com.lman.tachikoma-weekly-summary.plist`
 **排程**: 每日 9:00
 
 
-### 101. com.lman.tallgeese-linkedin-engage
+### 102. com.lman.tallgeese-linkedin-engage
 
 **檔案**: `com.lman.tallgeese-linkedin-engage.plist`
 **排程**: 每日 11:00
 
 
-### 102. com.lman.tallgeese-linkedin-post
+### 103. com.lman.tallgeese-linkedin-post
 
 **檔案**: `com.lman.tallgeese-linkedin-post.plist`
 **排程**: 每日 10:00
 
 
-### 103. com.lman.task-sync
+### 104. com.lman.task-sync
 
 **檔案**: `com.lman.task-sync.plist`
 **排程**: 每日 1:00
 
 
-### 104. com.lman.threads-post-0
+### 105. com.lman.threads-post-0
 
 **檔案**: `com.lman.threads-post-0.plist`
 **排程**: 每日 10:17
 
 
-### 105. com.lman.threads-post-1
+### 106. com.lman.threads-post-1
 
 **檔案**: `com.lman.threads-post-1.plist`
 **排程**: 每日 21:43
 
 
-### 106. com.lman.twitter-bot
+### 107. com.lman.twitter-bot
 
 **檔案**: `com.lman.twitter-bot.plist`
 **排程**: 每日 2:00
 
 
-### 107. com.lman.verify-inbox-cleanup
+### 108. com.lman.verify-inbox-cleanup
 
 **檔案**: `com.lman.verify-inbox-cleanup.plist`
 **排程**: 每日 0:15
 
 
-### 108. com.lman.voicetype4tw
+### 109. com.lman.voicetype4tw
 
 **檔案**: `com.lman.voicetype4tw.plist`
 **排程**: Unknown
 
 
-### 109. com.lman.watch-april
+### 110. com.lman.watch-april
 
 **檔案**: `com.lman.watch-april.plist`
 **排程**: 每日 23:30
 
 
-### 110. com.lman.watch-coo
+### 111. com.lman.watch-coo
 
 **檔案**: `com.lman.watch-coo.plist`
 **排程**: 每日 23:30
 
 
-### 111. com.lman.watch-cpo
+### 112. com.lman.watch-cpo
 
 **檔案**: `com.lman.watch-cpo.plist`
 **排程**: 每日 23:30
 
 
-### 112. com.lman.watch-elena
+### 113. com.lman.watch-elena
 
 **檔案**: `com.lman.watch-elena.plist`
 **排程**: 每日 23:35
 
 
-### 113. com.lman.watch-karpathy
+### 114. com.lman.watch-karpathy
 
 **檔案**: `com.lman.watch-karpathy.plist`
 **排程**: 每日 7:30
 
 
-### 114. com.lman.wells-tg-bot
+### 115. com.lman.wells-tg-bot
 
 **檔案**: `com.lman.wells-tg-bot.plist`
 **排程**: Unknown
 
 
-### 115. com.lman.wiki-weekly-health
+### 116. com.lman.wiki-weekly-health
 
 **檔案**: `com.lman.wiki-weekly-health.plist`
 **排程**: 每日 8:00
 
 
-### 116. com.lman.x-lmanchu-auto
+### 117. com.lman.x-lmanchu-auto
 
 **檔案**: `com.lman.x-lmanchu-auto.plist`
 **排程**: 每日 10:00
@@ -760,7 +766,7 @@ Model Name: Mac Studio
 
 ## 📜 自動化腳本清單
 
-共 96 個腳本：
+共 97 個腳本：
 
 ### ~/bin/ 目錄腳本
 
@@ -866,169 +872,175 @@ Model Name: Mac Studio
 **描述**: Token Weekly Report Generator
 
 
-#### 18. google-docs-auth.js
-
-**大小**: 3 KB
-**描述**: Google Docs OAuth Authorization
-
-
-#### 19. humanizer.js
-
-**大小**: 17 KB
-**描述**: Humanizer - Remove AI Writing Patterns
-
-
-#### 20. local-model-token-tracker.js
-
-**大小**: 16 KB
-**描述**: Local Model Token Tracker
-
-
-#### 21. log-social-interaction.js
-
-**大小**: 3 KB
-**描述**: Social Media Interaction Logger
-
-
-#### 22. oci-grab-a1.sh
-
-**大小**: 4 KB
-**描述**: No description
-
-
-#### 23. oci-setup-forum.sh
-
-**大小**: 3 KB
-**描述**: No description
-
-
-#### 24. ollama-zombie-check.sh
-
-**大小**: 4 KB
-**描述**: No description
-
-
-#### 25. organize-action-items.sh
-
-**大小**: 6 KB
-**描述**: No description
-
-
-#### 26. parse-sync-list.js
-
-**大小**: 4 KB
-**描述**: Parse Google Docs Sync List (Markdown) → JSON Config
-
-
-#### 27. presenton-gen.sh
-
-**大小**: 2 KB
-**描述**: No description
-
-
-#### 28. process-youtube-course.js
-
-**大小**: 13 KB
-**描述**: YouTube Course Processor
-
-
-#### 29. production-token-tracker.js
-
-**大小**: 15 KB
-**描述**: Production Token Tracker
-
-
-#### 30. pull-from-google-docs.js
-
-**大小**: 4 KB
-**描述**: Pull from Google Docs to Markdown
-
-
-#### 31. push-to-google-docs.js
-
-**大小**: 7 KB
-**描述**: Push Markdown to Google Docs
-
-
-#### 32. qmd-weekly-update.sh
-
-**大小**: 1 KB
-**描述**: No description
-
-
-#### 33. sync-all-docs.js
-
-**大小**: 9 KB
-**描述**: Sync All Tracked Documents
-
-
-#### 34. sync-irisgoop.sh
-
-**大小**: 4 KB
-**描述**: No description
-
-
-#### 35. sync-markdown-to-gdocs.js
-
-**大小**: 7 KB
-**描述**: Sync Markdown ↔ Google Docs
-
-
-#### 36. sync-obsidian-to-tandem.js
-
-**大小**: 7 KB
-**描述**: Sync Obsidian directory to Tandem (Improved v2.0)
-
-
-#### 37. task-queue-watcher.js
-
-**大小**: 9 KB
-**描述**: MAGI Task Queue Watcher
-
-
-#### 38. token-tracking-integration-example.js
-
-**大小**: 8 KB
-**描述**: Token Tracking Integration Example
-
-
-#### 39. track-social-media.js
-
-**大小**: 7 KB
-**描述**: IrisGo Social Media Tracker
-
-
-#### 40. twitter-resume-reminder.sh
-
-**大小**: 1 KB
-**描述**: No description
-
-
-#### 41. update-google-doc-v2.js
-
-**大小**: 13 KB
-**描述**: Update Existing Google Docs v2
-
-
-#### 42. update-google-doc.js
-
-**大小**: 7 KB
-**描述**: Update Existing Google Docs
-
-
-#### 43. update-screenshot-latest.sh
+#### 18. github-mcp-headers.sh
 
 **大小**: 0 KB
 **描述**: No description
 
 
-#### 44. verify-inbox-cleanup.js
+#### 19. google-docs-auth.js
+
+**大小**: 3 KB
+**描述**: Google Docs OAuth Authorization
+
+
+#### 20. humanizer.js
+
+**大小**: 17 KB
+**描述**: Humanizer - Remove AI Writing Patterns
+
+
+#### 21. local-model-token-tracker.js
+
+**大小**: 16 KB
+**描述**: Local Model Token Tracker
+
+
+#### 22. log-social-interaction.js
+
+**大小**: 3 KB
+**描述**: Social Media Interaction Logger
+
+
+#### 23. oci-grab-a1.sh
+
+**大小**: 4 KB
+**描述**: No description
+
+
+#### 24. oci-setup-forum.sh
+
+**大小**: 3 KB
+**描述**: No description
+
+
+#### 25. ollama-zombie-check.sh
+
+**大小**: 4 KB
+**描述**: No description
+
+
+#### 26. organize-action-items.sh
+
+**大小**: 6 KB
+**描述**: No description
+
+
+#### 27. parse-sync-list.js
+
+**大小**: 4 KB
+**描述**: Parse Google Docs Sync List (Markdown) → JSON Config
+
+
+#### 28. presenton-gen.sh
+
+**大小**: 2 KB
+**描述**: No description
+
+
+#### 29. process-youtube-course.js
+
+**大小**: 13 KB
+**描述**: YouTube Course Processor
+
+
+#### 30. production-token-tracker.js
+
+**大小**: 15 KB
+**描述**: Production Token Tracker
+
+
+#### 31. pull-from-google-docs.js
+
+**大小**: 4 KB
+**描述**: Pull from Google Docs to Markdown
+
+
+#### 32. push-to-google-docs.js
+
+**大小**: 7 KB
+**描述**: Push Markdown to Google Docs
+
+
+#### 33. qmd-weekly-update.sh
+
+**大小**: 1 KB
+**描述**: No description
+
+
+#### 34. sync-all-docs.js
+
+**大小**: 9 KB
+**描述**: Sync All Tracked Documents
+
+
+#### 35. sync-irisgoop.sh
+
+**大小**: 4 KB
+**描述**: No description
+
+
+#### 36. sync-markdown-to-gdocs.js
+
+**大小**: 7 KB
+**描述**: Sync Markdown ↔ Google Docs
+
+
+#### 37. sync-obsidian-to-tandem.js
+
+**大小**: 7 KB
+**描述**: Sync Obsidian directory to Tandem (Improved v2.0)
+
+
+#### 38. task-queue-watcher.js
+
+**大小**: 9 KB
+**描述**: MAGI Task Queue Watcher
+
+
+#### 39. token-tracking-integration-example.js
+
+**大小**: 8 KB
+**描述**: Token Tracking Integration Example
+
+
+#### 40. track-social-media.js
+
+**大小**: 7 KB
+**描述**: IrisGo Social Media Tracker
+
+
+#### 41. twitter-resume-reminder.sh
+
+**大小**: 1 KB
+**描述**: No description
+
+
+#### 42. update-google-doc-v2.js
+
+**大小**: 13 KB
+**描述**: Update Existing Google Docs v2
+
+
+#### 43. update-google-doc.js
+
+**大小**: 7 KB
+**描述**: Update Existing Google Docs
+
+
+#### 44. update-screenshot-latest.sh
+
+**大小**: 0 KB
+**描述**: No description
+
+
+#### 45. verify-inbox-cleanup.js
 
 **大小**: 10 KB
 **描述**: Inbox Cleanup Verification Script
 
 
-#### 45. wiki-weekly-health.sh
+#### 46. wiki-weekly-health.sh
 
 **大小**: 6 KB
 **描述**: No description
@@ -1594,6 +1606,6 @@ ollama pull gpt-oss:20b
 
 ---
 
-*生成時間: 2026-11-14T16:30:05.949Z*
+*生成時間: 2026-11-21T16:30:08.931Z*
 *生成器版本: v1.0.0*
 *Iris System - Iris (Melchior)*
