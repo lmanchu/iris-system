@@ -1,7 +1,7 @@
 # MAGI System Snapshot
 
-**版本**: v2026-11-22
-**生成時間**: 2026-11-21T16:30:08.931Z
+**版本**: v2026-11-29
+**生成時間**: 2026-11-28T16:30:06.283Z
 **記憶檔案版本**: 2026-02-18 (v4.0 - 精簡版，三層記憶時代)
 
 ---
@@ -57,7 +57,7 @@ Model Name: Mac Studio
 
 ## 🤖 LaunchAgents 清單
 
-共 117 個定時任務：
+共 119 個定時任務：
 
 ### 1. com.lman.abuse-watch
 
@@ -251,511 +251,523 @@ Model Name: Mac Studio
 **排程**: Unknown
 
 
-### 33. com.lman.episodic-memory-sync
+### 33. com.lman.episodic-backfill-daily
+
+**檔案**: `com.lman.episodic-backfill-daily.plist`
+**排程**: 每日 5:30
+
+
+### 34. com.lman.episodic-memory-sync
 
 **檔案**: `com.lman.episodic-memory-sync.plist`
 **排程**: 每 0 小時
 
 
-### 34. com.lman.gloria-gateway
+### 35. com.lman.gloria-gateway
 
 **檔案**: `com.lman.gloria-gateway.plist`
 **排程**: Unknown
 
 
-### 35. com.lman.gloria-investor-update-reminder
+### 36. com.lman.gloria-investor-update-reminder
 
 **檔案**: `com.lman.gloria-investor-update-reminder.plist`
 **排程**: 每日 10:00
 
 
-### 36. com.lman.health-anomaly
+### 37. com.lman.health-anomaly
 
 **檔案**: `com.lman.health-anomaly.plist`
 **排程**: 每日 9:00
 
 
-### 37. com.lman.health-ingest
+### 38. com.lman.health-ingest
 
 **檔案**: `com.lman.health-ingest.plist`
 **排程**: 每 1 小時
 
 
-### 38. com.lman.health-med-remind
+### 39. com.lman.health-med-remind
 
 **檔案**: `com.lman.health-med-remind.plist`
 **排程**: Unknown
 
 
-### 39. com.lman.health-morning-brief
+### 40. com.lman.health-morning-brief
 
 **檔案**: `com.lman.health-morning-brief.plist`
 **排程**: 每日 8:30
 
 
-### 40. com.lman.health-receiver
+### 41. com.lman.health-receiver
 
 **檔案**: `com.lman.health-receiver.plist`
 **排程**: Unknown
 
 
-### 41. com.lman.heimdall-scan
+### 42. com.lman.heimdall-scan
 
 **檔案**: `com.lman.heimdall-scan.plist`
 **排程**: 每日 8:57
 
 
-### 42. com.lman.hiyori
+### 43. com.lman.hiyori
 
 **檔案**: `com.lman.hiyori.plist`
 **排程**: Unknown
 
 
-### 43. com.lman.inbox-archiver
+### 44. com.lman.inbox-archiver
 
 **檔案**: `com.lman.inbox-archiver.plist`
 **排程**: 每日 5:00
 
 
-### 44. com.lman.infra-health
+### 45. com.lman.infra-health
 
 **檔案**: `com.lman.infra-health.plist`
 **排程**: 每 0 小時
 
 
-### 45. com.lman.iris-app-monitor
+### 46. com.lman.iris-app-monitor
 
 **檔案**: `com.lman.iris-app-monitor.plist`
 **排程**: Unknown
 
 
-### 46. com.lman.iris-reminder
+### 47. com.lman.iris-reminder
 
 **檔案**: `com.lman.iris-reminder.plist`
 **排程**: 每日 9:30
 
 
-### 47. com.lman.iris-snapshot
+### 48. com.lman.iris-snapshot
 
 **檔案**: `com.lman.iris-snapshot.plist`
 **排程**: 每日 0:30
 
 
-### 48. com.lman.iris-sync
+### 49. com.lman.iris-sync
 
 **檔案**: `com.lman.iris-sync.plist`
 **排程**: 每日 0:00
 
 
-### 49. com.lman.iris-task-watcher
+### 50. com.lman.iris-task-watcher
 
 **檔案**: `com.lman.iris-task-watcher.plist`
 **排程**: Unknown
 
 
-### 50. com.lman.iris-verify
+### 51. com.lman.iris-verify
 
 **檔案**: `com.lman.iris-verify.plist`
 **排程**: 每 0 小時
 
 
-### 51. com.lman.irisgo-docs-sync
+### 52. com.lman.irisgo-bridge
+
+**檔案**: `com.lman.irisgo-bridge.plist`
+**排程**: Unknown
+
+
+### 53. com.lman.irisgo-docs-sync
 
 **檔案**: `com.lman.irisgo-docs-sync.plist`
 **排程**: 每 72 小時
 
 
-### 52. com.lman.irisgo-frames-retention
+### 54. com.lman.irisgo-frames-retention
 
 **檔案**: `com.lman.irisgo-frames-retention.plist`
 **排程**: 每日 4:30
 
 
-### 53. com.lman.linkedin-curator-post-0
+### 55. com.lman.linkedin-curator-post-0
 
 **檔案**: `com.lman.linkedin-curator-post-0.plist`
 **排程**: 每日 9:30
 
 
-### 54. com.lman.linkedin-curator-post-1
+### 56. com.lman.linkedin-curator-post-1
 
 **檔案**: `com.lman.linkedin-curator-post-1.plist`
 **排程**: 每日 14:45
 
 
-### 55. com.lman.linkedin-curator-post-2
+### 57. com.lman.linkedin-curator-post-2
 
 **檔案**: `com.lman.linkedin-curator-post-2.plist`
 **排程**: 每日 18:20
 
 
-### 56. com.lman.linkedin-curator-reply-0
+### 58. com.lman.linkedin-curator-reply-0
 
 **檔案**: `com.lman.linkedin-curator-reply-0.plist`
 **排程**: 每日 10:15
 
 
-### 57. com.lman.linkedin-curator-reply-1
+### 59. com.lman.linkedin-curator-reply-1
 
 **檔案**: `com.lman.linkedin-curator-reply-1.plist`
 **排程**: 每日 11:45
 
 
-### 58. com.lman.linkedin-curator-reply-2
+### 60. com.lman.linkedin-curator-reply-2
 
 **檔案**: `com.lman.linkedin-curator-reply-2.plist`
 **排程**: 每日 13:20
 
 
-### 59. com.lman.linkedin-curator-reply-3
+### 61. com.lman.linkedin-curator-reply-3
 
 **檔案**: `com.lman.linkedin-curator-reply-3.plist`
 **排程**: 每日 15:30
 
 
-### 60. com.lman.linkedin-curator-reply-4
+### 62. com.lman.linkedin-curator-reply-4
 
 **檔案**: `com.lman.linkedin-curator-reply-4.plist`
 **排程**: 每日 16:50
 
 
-### 61. com.lman.linkedin-curator-reply-5
+### 63. com.lman.linkedin-curator-reply-5
 
 **檔案**: `com.lman.linkedin-curator-reply-5.plist`
 **排程**: 每日 19:15
 
 
-### 62. com.lman.linkedin-curator-reply-6
+### 64. com.lman.linkedin-curator-reply-6
 
 **檔案**: `com.lman.linkedin-curator-reply-6.plist`
 **排程**: 每日 9:00
 
 
-### 63. com.lman.linkedin-curator-reply-7
+### 65. com.lman.linkedin-curator-reply-7
 
 **檔案**: `com.lman.linkedin-curator-reply-7.plist`
 **排程**: 每日 12:30
 
 
-### 64. com.lman.linkedin-curator-reply-8
+### 66. com.lman.linkedin-curator-reply-8
 
 **檔案**: `com.lman.linkedin-curator-reply-8.plist`
 **排程**: 每日 14:00
 
 
-### 65. com.lman.linkedin-curator-reply-9
+### 67. com.lman.linkedin-curator-reply-9
 
 **檔案**: `com.lman.linkedin-curator-reply-9.plist`
 **排程**: 每日 17:30
 
 
-### 66. com.lman.lmanwiki-compile
+### 68. com.lman.lmanwiki-compile
 
 **檔案**: `com.lman.lmanwiki-compile.plist`
 **排程**: 每日 2:00
 
 
-### 67. com.lman.lmanwiki-lint
+### 69. com.lman.lmanwiki-lint
 
 **檔案**: `com.lman.lmanwiki-lint.plist`
 **排程**: 每日 3:00
 
 
-### 68. com.lman.lmanwiki-sync
+### 70. com.lman.lmanwiki-sync
 
 **檔案**: `com.lman.lmanwiki-sync.plist`
 **排程**: 每日 1:30
 
 
-### 69. com.lman.magi-probe
+### 71. com.lman.magi-probe
 
 **檔案**: `com.lman.magi-probe.plist`
 **排程**: 每日 7:40
 
 
-### 70. com.lman.magi-state-refresh
+### 72. com.lman.magi-state-refresh
 
 **檔案**: `com.lman.magi-state-refresh.plist`
 **排程**: 每日 7:30
 
 
-### 71. com.lman.memory-usage-scan
+### 73. com.lman.memory-usage-scan
 
 **檔案**: `com.lman.memory-usage-scan.plist`
 **排程**: 每日 3:40
 
 
-### 72. com.lman.mission-control-alert
+### 74. com.lman.mission-control-alert
 
 **檔案**: `com.lman.mission-control-alert.plist`
 **排程**: 每日 2:00
 
 
-### 73. com.lman.mission-control-auto-update
+### 75. com.lman.mission-control-auto-update
 
 **檔案**: `com.lman.mission-control-auto-update.plist`
 **排程**: 每日 0:30
 
 
-### 74. com.lman.mission-control-sync
+### 76. com.lman.mission-control-sync
 
 **檔案**: `com.lman.mission-control-sync.plist`
 **排程**: Unknown
 
 
-### 75. com.lman.notchyinput
+### 77. com.lman.notchyinput
 
 **檔案**: `com.lman.notchyinput.plist`
 **排程**: Unknown
 
 
-### 76. com.lman.ollama-zombie-check
+### 78. com.lman.ollama-zombie-check
 
 **檔案**: `com.lman.ollama-zombie-check.plist`
 **排程**: 每 0 小時
 
 
-### 77. com.lman.openwiki-ingest
+### 79. com.lman.openwiki-ingest
 
 **檔案**: `com.lman.openwiki-ingest.plist`
 **排程**: 每日 8:00
 
 
-### 78. com.lman.orpheus-doctor
+### 80. com.lman.orpheus-doctor
 
 **檔案**: `com.lman.orpheus-doctor.plist`
 **排程**: 每日 9:30
 
 
-### 79. com.lman.ow-tunnel-lmaninux-irisgo-next
+### 81. com.lman.ow-tunnel-lmaninux-irisgo-next
 
 **檔案**: `com.lman.ow-tunnel-lmaninux-irisgo-next.plist`
 **排程**: Unknown
 
 
-### 80. com.lman.ow-tunnel-lmaninux
+### 82. com.lman.ow-tunnel-lmaninux
 
 **檔案**: `com.lman.ow-tunnel-lmaninux.plist`
 **排程**: Unknown
 
 
-### 81. com.lman.ow-tunnel-swift-acer-wsl
+### 83. com.lman.ow-tunnel-swift-acer-wsl
 
 **檔案**: `com.lman.ow-tunnel-swift-acer-wsl.plist`
 **排程**: Unknown
 
 
-### 82. com.lman.partnerships-sync
+### 84. com.lman.partnerships-sync
 
 **檔案**: `com.lman.partnerships-sync.plist`
 **排程**: 每日 9:00
 
 
-### 83. com.lman.persona-updater
+### 85. com.lman.persona-updater
 
 **檔案**: `com.lman.persona-updater.plist`
 **排程**: 每日 1:30
 
 
-### 84. com.lman.polyclaw-cfo
+### 86. com.lman.polyclaw-cfo
 
 **檔案**: `com.lman.polyclaw-cfo.plist`
 **排程**: 每日 9:00
 
 
-### 85. com.lman.qmd-update
+### 87. com.lman.qmd-update
 
 **檔案**: `com.lman.qmd-update.plist`
 **排程**: 每 72 小時
 
 
-### 86. com.lman.reddit-reply
+### 88. com.lman.reddit-reply
 
 **檔案**: `com.lman.reddit-reply.plist`
 **排程**: 每日 10:00
 
 
-### 87. com.lman.register-judge
+### 89. com.lman.register-judge
 
 **檔案**: `com.lman.register-judge.plist`
 **排程**: 每 0 小時
 
 
-### 88. com.lman.register-sweep
+### 90. com.lman.register-sweep
 
 **檔案**: `com.lman.register-sweep.plist`
 **排程**: 每日 7:40
 
 
-### 89. com.lman.scheduled-tasks-updater
+### 91. com.lman.scheduled-tasks-updater
 
 **檔案**: `com.lman.scheduled-tasks-updater.plist`
 **排程**: 每日 3:30
 
 
-### 90. com.lman.screenshot-watcher
+### 92. com.lman.screenshot-watcher
 
 **檔案**: `com.lman.screenshot-watcher.plist`
 **排程**: Unknown
 
 
-### 91. com.lman.slack-summary
+### 93. com.lman.slack-summary
 
 **檔案**: `com.lman.slack-summary.plist`
 **排程**: 每日 8:00
 
 
-### 92. com.lman.stablecoin-arbitrage
+### 94. com.lman.stablecoin-arbitrage
 
 **檔案**: `com.lman.stablecoin-arbitrage.plist`
 **排程**: 每 0 小時
 
 
-### 93. com.lman.startup-health-check
+### 95. com.lman.startup-health-check
 
 **檔案**: `com.lman.startup-health-check.plist`
 **排程**: 每日 9:00
 
 
-### 94. com.lman.sync-irisgoop
+### 96. com.lman.sync-irisgoop
 
 **檔案**: `com.lman.sync-irisgoop.plist`
 **排程**: 每日 2:00
 
 
-### 95. com.lman.tachikoma-april
+### 97. com.lman.tachikoma-april
 
 **檔案**: `com.lman.tachikoma-april.plist`
 **排程**: Unknown
 
 
-### 96. com.lman.tachikoma-askpg-irixion
+### 98. com.lman.tachikoma-askpg-irixion
 
 **檔案**: `com.lman.tachikoma-askpg-irixion.plist`
 **排程**: Unknown
 
 
-### 97. com.lman.tachikoma-daily-brief
+### 99. com.lman.tachikoma-daily-brief
 
 **檔案**: `com.lman.tachikoma-daily-brief.plist`
 **排程**: 每日 8:30
 
 
-### 98. com.lman.tachikoma-elena
+### 100. com.lman.tachikoma-elena
 
 **檔案**: `com.lman.tachikoma-elena.plist`
 **排程**: Unknown
 
 
-### 99. com.lman.tachikoma-kitt-irixion
+### 101. com.lman.tachikoma-kitt-irixion
 
 **檔案**: `com.lman.tachikoma-kitt-irixion.plist`
 **排程**: Unknown
 
 
-### 100. com.lman.tachikoma-qmd-server
+### 102. com.lman.tachikoma-qmd-server
 
 **檔案**: `com.lman.tachikoma-qmd-server.plist`
 **排程**: Unknown
 
 
-### 101. com.lman.tachikoma-weekly-summary
+### 103. com.lman.tachikoma-weekly-summary
 
 **檔案**: `com.lman.tachikoma-weekly-summary.plist`
 **排程**: 每日 9:00
 
 
-### 102. com.lman.tallgeese-linkedin-engage
+### 104. com.lman.tallgeese-linkedin-engage
 
 **檔案**: `com.lman.tallgeese-linkedin-engage.plist`
 **排程**: 每日 11:00
 
 
-### 103. com.lman.tallgeese-linkedin-post
+### 105. com.lman.tallgeese-linkedin-post
 
 **檔案**: `com.lman.tallgeese-linkedin-post.plist`
 **排程**: 每日 10:00
 
 
-### 104. com.lman.task-sync
+### 106. com.lman.task-sync
 
 **檔案**: `com.lman.task-sync.plist`
 **排程**: 每日 1:00
 
 
-### 105. com.lman.threads-post-0
+### 107. com.lman.threads-post-0
 
 **檔案**: `com.lman.threads-post-0.plist`
 **排程**: 每日 10:17
 
 
-### 106. com.lman.threads-post-1
+### 108. com.lman.threads-post-1
 
 **檔案**: `com.lman.threads-post-1.plist`
 **排程**: 每日 21:43
 
 
-### 107. com.lman.twitter-bot
+### 109. com.lman.twitter-bot
 
 **檔案**: `com.lman.twitter-bot.plist`
 **排程**: 每日 2:00
 
 
-### 108. com.lman.verify-inbox-cleanup
+### 110. com.lman.verify-inbox-cleanup
 
 **檔案**: `com.lman.verify-inbox-cleanup.plist`
 **排程**: 每日 0:15
 
 
-### 109. com.lman.voicetype4tw
+### 111. com.lman.voicetype4tw
 
 **檔案**: `com.lman.voicetype4tw.plist`
 **排程**: Unknown
 
 
-### 110. com.lman.watch-april
+### 112. com.lman.watch-april
 
 **檔案**: `com.lman.watch-april.plist`
 **排程**: 每日 23:30
 
 
-### 111. com.lman.watch-coo
+### 113. com.lman.watch-coo
 
 **檔案**: `com.lman.watch-coo.plist`
 **排程**: 每日 23:30
 
 
-### 112. com.lman.watch-cpo
+### 114. com.lman.watch-cpo
 
 **檔案**: `com.lman.watch-cpo.plist`
 **排程**: 每日 23:30
 
 
-### 113. com.lman.watch-elena
+### 115. com.lman.watch-elena
 
 **檔案**: `com.lman.watch-elena.plist`
 **排程**: 每日 23:35
 
 
-### 114. com.lman.watch-karpathy
+### 116. com.lman.watch-karpathy
 
 **檔案**: `com.lman.watch-karpathy.plist`
 **排程**: 每日 7:30
 
 
-### 115. com.lman.wells-tg-bot
+### 117. com.lman.wells-tg-bot
 
 **檔案**: `com.lman.wells-tg-bot.plist`
 **排程**: Unknown
 
 
-### 116. com.lman.wiki-weekly-health
+### 118. com.lman.wiki-weekly-health
 
 **檔案**: `com.lman.wiki-weekly-health.plist`
 **排程**: 每日 8:00
 
 
-### 117. com.lman.x-lmanchu-auto
+### 119. com.lman.x-lmanchu-auto
 
 **檔案**: `com.lman.x-lmanchu-auto.plist`
 **排程**: 每日 10:00
@@ -1606,6 +1618,6 @@ ollama pull gpt-oss:20b
 
 ---
 
-*生成時間: 2026-11-21T16:30:08.931Z*
+*生成時間: 2026-11-28T16:30:06.283Z*
 *生成器版本: v1.0.0*
 *Iris System - Iris (Melchior)*
